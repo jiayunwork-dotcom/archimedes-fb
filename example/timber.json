@@ -1,0 +1,12 @@
+{
+  "name": "timber-block",
+  "density": 600,
+  "volume": 2,
+  "mass": 1200,
+  "fluid_density": 1000,
+  "waterline_area": 2,
+  "moulded_depth": 1,
+  "length": 2,
+  "breadth": 1,
+  "kg": 0.3
+}
